@@ -1,0 +1,5 @@
+<div class="d-flex w-25 me-auto my-2">
+     <button onclick="decrease()" class="btn btn-outline-dark">-</button>
+     <input class="form-control" value="1" type="text" name="" id="quentaty">
+     <button onclick="increase()" class="btn btn-outline-dark">+</button>
+</div>
